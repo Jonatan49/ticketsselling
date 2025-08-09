@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>בדיקת תשלום מוצלח - HYP Integration</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+            margin: 0;
+            padding: 20px;
+            direction: rtl;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(45deg, #28a745, #20c997);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .content {
+            padding: 30px;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(45deg, #28a745, #20c997);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            margin: 10px 5px;
+            transition: transform 0.2s;
+            font-size: 16px;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .success-box {
+            background: #d4edda;
+            border: 2px solid #28a745;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .test-card {
+            background: #e3f2fd;
+            border: 2px solid #2196f3;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .milestone {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎉 בדיקת תשלום מוצלח - שלב אחרון!</h1>
+            <p>HYP Integration - בדיקה סופית לפני הפעלה בייצור</p>
+        </div>
+        
+        <div class="content">
+            <div class="success-box">
+                <h3>✅ מה הושג עד כה:</h3>
+                <ul>
+                    <li>✅ פורטל HYP הוגדר נכון עם callback URLs</li>
+                    <li>✅ ביטולי תשלום מופנים נכון לעמוד הביטול שלנו</li>
+                    <li>✅ לא מקבלים יותר "Not Found"</li>
+                    <li>✅ המערכת מזהה ומעדכנת סטטוסי כרטיסים</li>
+                </ul>
+            </div>
+            
+            <div class="milestone">
+                <h4>🎯 הבדיקה האחרונה:</h4>
+                <p><strong>מטרה:</strong> לוודא שתשלום מוצלח מפנה לשלב 5 עם הודעת הצלחה</p>
+                <p><strong>כרטיס לבדיקה:</strong> a5c6b40d-dfd5-4e47-9201-b6aed35c28fe</p>
+                <p><strong>צפוי:</strong> אחרי התשלום המוצלח - מעבר אוטומטי לשלב 5 עם כל פרטי ההזמנה</p>
+            </div>
+            
+            <div style="text-align: center; margin: 30px 0;">
+                <h3>🔗 קישור לבדיקת תשלום מוצלח:</h3>
+                <a href="https://pay.hyp.co.il/p/?Amount=99&ClientLName=%D7%9B%D7%94%D7%9F&ClientName=%D7%99%D7%95%D7%A0%D7%AA%D7%9F&Info=%D7%9B%D7%A8%D7%98%D7%99%D7%A1%20%D7%9C%D7%90%D7%99%D7%A8%D7%95%D7%A2%20-%20%D7%9E%D7%A1%D7%99%D7%91%D7%AA%20%D7%A7%D7%99%D7%A5%20ANIMALS%20GROUP%202025&Masof=4501907028&Order=a5c6b40d-dfd5-4e47-9201-b6aed35c28fe&UTF8=True&UTF8out=True&action=pay&email=yonatancohen12123%40gmail.com&signature=d33479425d4203e55ec29380c214936f80c5d0600e3c045cd46153c9e479486a" 
+                   target="_blank" class="button">🚀 פתח עמוד תשלום HYP (בדיקה סופית)</a>
+            </div>
+            
+            <div class="test-card">
+                <h4>💳 פרטי כרטיס הבדיקה:</h4>
+                <p><strong>מספר כרטיס:</strong> 5326105300985614</p>
+                <p><strong>תוקף:</strong> 12/25</p>
+                <p><strong>CVV:</strong> 125</p>
+                <p><strong>תעודת זהות:</strong> 890108566</p>
+                <p><strong>זכור:</strong> השתמש בכרטיס הבדיקה לתשלום מלא (לא ביטול)</p>
+            </div>
+            
+            <div style="background: #d1ecf1; border: 2px solid #bee5eb; border-radius: 8px; padding: 15px;">
+                <h4>🏆 אם הבדיקה תצליח:</h4>
+                <p><strong>HYP Integration יהיה 100% מוכן לייצור!</strong></p>
+                <ul>
+                    <li>לקוחות יוכלו לרכוש כרטיסים</li>
+                    <li>תשלומים יעברו דרך HYP בצורה מאובטחת</li>
+                    <li>הפניות חזרה למערכת יעבדו מושלם</li>
+                    <li>שלב 5 יציג הודעת הצלחה ופרטי כרטיס</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

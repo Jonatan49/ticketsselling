@@ -1,0 +1,722 @@
+{
+  "testRun": {
+    "timestamp": "2025-08-04T17:47:30.531Z",
+    "duration": "8.35s",
+    "concurrentUsers": 50
+  },
+  "summary": {
+    "totalTests": 100,
+    "passed": 50,
+    "failed": 50,
+    "successRate": "50.00%"
+  },
+  "performance": {
+    "avgResponseTime": "5690.60ms",
+    "maxResponseTime": "4017ms",
+    "minResponseTime": "76ms"
+  },
+  "errors": [
+    {
+      "testName": "purchase_user_9",
+      "userId": 9,
+      "error": "Purchase failed: Unknown error"
+    },
+    {
+      "testName": "purchase_user_20",
+      "userId": 20,
+      "error": "Purchase failed: Unknown error"
+    },
+    {
+      "testName": "purchase_user_8",
+      "userId": 8,
+      "error": "Purchase failed: Unknown error"
+    },
+    {
+      "testName": "purchase_user_16",
+      "userId": 16,
+      "error": "Purchase failed: Unknown error"
+    },
+    {
+      "testName": "purchase_user_2",
+      "userId": 2,
+      "error": "Purchase failed: Unknown error"
+    },
+    {
+      "testName": "purchase_user_21",
+      "userId": 21,
+      "error": "Purchase failed: Unknown error"
+    },
+    {
+      "testName": "purchase_user_6",
+      "userId": 6,
+      "error": "Purchase failed: Unknown error"
+    },
+    {
+      "testName": "purchase_user_12",
+      "userId": 12,
+      "error": "Purchase failed: Unknown error"
+    },
+    {
+      "testName": "purchase_user_5",
+      "userId": 5,
+      "error": "Purchase failed: Unknown error"
+    },
+    {
+      "testName": "purchase_user_17",
+      "userId": 17,
+      "error": "Purchase failed: Unknown error"
+    }
+  ],
+  "testDetails": {
+    "auth_user_16": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.246Z",
+      "userId": 16,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJmNTJiNmRiNC1hMDg4LTRkNmItODkyMy01NzhjMmQxOWVlMTUiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjE2QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0NywiZXhwIjoxNzU0OTM0NDQ3fQ.UaJjBUEl0KWDw7j6DMbc2kPTiHl_wmWyIKrFEOxGkqY",
+      "responseTime": 4198
+    },
+    "auth_user_9": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.248Z",
+      "userId": 9,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJiMTc4MTdiMi1iMjMzLTRkZDUtYWFiNi1iYWVkN2NlM2Y4MjciLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjlAdGVzdC5hbmltYWxzLmdyb3VwIiwiaWF0IjoxNzU0MzI5NjQ3LCJleHAiOjE3NTQ5MzQ0NDd9.r5zevOGbD0y1Pmjp9FbxO749F9tonMTYb9Rg3ch607E",
+      "responseTime": 4207
+    },
+    "auth_user_8": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.251Z",
+      "userId": 8,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI0YzU5MjdlNC00MjRkLTRlNmYtYjM2My0yZDQ4ZTI2MDU0OWQiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjhAdGVzdC5hbmltYWxzLmdyb3VwIiwiaWF0IjoxNzU0MzI5NjQ3LCJleHAiOjE3NTQ5MzQ0NDd9.lSVlf0XruuSj5oZRxK6FwEFKvwGBJ64Sf4QC715XP8Q",
+      "responseTime": 4210
+    },
+    "auth_user_20": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.255Z",
+      "userId": 20,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIzMmNlMTAyYy0zMDc3LTRlNmUtYmVkMy02OTdjYWU4ZGIwNDIiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjIwQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0NywiZXhwIjoxNzU0OTM0NDQ3fQ.7lRyF-AxI2lrCCeFr2naAZ99KSW1baJ7qHMiC24VxJg",
+      "responseTime": 4203
+    },
+    "purchase_user_9": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.467Z",
+      "userId": 9,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_20": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.475Z",
+      "userId": 20,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_8": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.478Z",
+      "userId": 8,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_16": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.482Z",
+      "userId": 16,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_21": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.487Z",
+      "userId": 21,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIzNTkwZTRhYi1jMjFkLTQwMzItOTliYi02NTQ5OTJlNTE4ZGUiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjIxQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0NywiZXhwIjoxNzU0OTM0NDQ3fQ.-R3_Wn0zcA3nQkOgdA3zwmkWoQKqS3aNnh3lPXUcTuA",
+      "responseTime": 4433
+    },
+    "auth_user_2": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.489Z",
+      "userId": 2,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjMDY5ZmI3NS0xNzY2LTQxYmMtOGU5Yi1lNmY0NGVlNmU4MTEiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjJAdGVzdC5hbmltYWxzLmdyb3VwIiwiaWF0IjoxNzU0MzI5NjQ3LCJleHAiOjE3NTQ5MzQ0NDd9.nWqeszAn0MotZ3IiM3t9P9B1_iDMvap5cKyrsv22BqU",
+      "responseTime": 4454
+    },
+    "auth_user_6": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.511Z",
+      "userId": 6,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIxZGNkZjQxZS0yZDAxLTQ4MDItYmU4My01ZjI1NjJiNjg0OTgiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjZAdGVzdC5hbmltYWxzLmdyb3VwIiwiaWF0IjoxNzU0MzI5NjQ3LCJleHAiOjE3NTQ5MzQ0NDd9.sWWdamAT9muuUtkzUCx9EvWVCvzf31fgefKROzshreU",
+      "responseTime": 4471
+    },
+    "auth_user_12": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.520Z",
+      "userId": 12,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJlNTZiOTY0OC0wODNjLTRmMTItYmE2ZC05Nzk0NmQ0NzczZjgiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjEyQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0NywiZXhwIjoxNzU0OTM0NDQ3fQ.NFnedj_-LxGZdLMOyociU9peVOwd1qGiH-n9jeUs0MU",
+      "responseTime": 4475
+    },
+    "purchase_user_2": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.652Z",
+      "userId": 2,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_21": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.653Z",
+      "userId": 21,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_6": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.667Z",
+      "userId": 6,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_12": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.690Z",
+      "userId": 12,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_5": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.731Z",
+      "userId": 5,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJiZjQ0OGM1My1iM2M1LTRhZTEtOTEyOS0yODkzYzkyZGM2ZGUiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjVAdGVzdC5hbmltYWxzLmdyb3VwIiwiaWF0IjoxNzU0MzI5NjQ3LCJleHAiOjE3NTQ5MzQ0NDd9.iPbr524Rd7AuYFLG8qKMJC1pKFJ7l6IBhYE55XhGBKw",
+      "responseTime": 4694
+    },
+    "auth_user_17": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.734Z",
+      "userId": 17,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJlMGEzZTJhOS03YzdmLTQwNjAtYjVkMi00ODM2ZWI0OWI3OTAiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjE3QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0NywiZXhwIjoxNzU0OTM0NDQ3fQ.0a19BVeFElHFx3dTDKVfPGPn1jjBunxVIPm5P3WEblc",
+      "responseTime": 4684
+    },
+    "auth_user_4": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.775Z",
+      "userId": 4,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJiZDdlMDNhZS1iNDUwLTQ3YTgtYWVmZS00OTIzNjFkMzIzNWUiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjRAdGVzdC5hbmltYWxzLmdyb3VwIiwiaWF0IjoxNzU0MzI5NjQ3LCJleHAiOjE3NTQ5MzQ0NDd9.gwEcSxfQUwrZxMD8rBnmc9J_7z0EI4iIU-VMGwJwzic",
+      "responseTime": 4738
+    },
+    "auth_user_18": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.778Z",
+      "userId": 18,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1ZjQzZDA0OS0yZjQ0LTQ5MTQtODlmNi03NzY4MWI4YThlZGQiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjE4QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0NywiZXhwIjoxNzU0OTM0NDQ3fQ.y4i_zC4sS6NEHxCtosVQgkNgAg5C4nJ70Molf_IfEAE",
+      "responseTime": 4728
+    },
+    "purchase_user_5": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.888Z",
+      "userId": 5,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_17": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.895Z",
+      "userId": 17,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_4": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.943Z",
+      "userId": 4,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_18": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:27.945Z",
+      "userId": 18,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_1": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.980Z",
+      "userId": 1,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI5MjRhOTVmYi04ZmM1LTQ2YTYtYjcxMS1jNTcxYzI1NzY4OGUiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjFAdGVzdC5hbmltYWxzLmdyb3VwIiwiaWF0IjoxNzU0MzI5NjQ3LCJleHAiOjE3NTQ5MzQ0NDd9.r6nC7KcBVwnsdPwZdcdvqVySKrfEjhhNbsB7UO7M4fI",
+      "responseTime": 4948
+    },
+    "auth_user_22": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:27.986Z",
+      "userId": 22,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjMjVmZTJjMy03ZDEzLTQyODAtYjQ3NS03NDNhNmEyYTBiNjUiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjIyQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0NywiZXhwIjoxNzU0OTM0NDQ3fQ.04pT3LB7lEoZ2LDm-T1RQ0BFaMFUj4tSmie8UoVofns",
+      "responseTime": 4932
+    },
+    "auth_user_19": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.031Z",
+      "userId": 19,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI3MmIyYzk5Mi1iNTIwLTQyNTUtYjI3MS0yNjZjZjVlNGIyNjMiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjE5QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.IsaJ690xWvGzoZgOZeMVtEOW-QN3UJJ73J-ZIHjfs3M",
+      "responseTime": 4979
+    },
+    "auth_user_13": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.042Z",
+      "userId": 13,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2MmE5YTI1Yi05ZWU0LTQ3YzItODVkOC0wYzg2ZTc4M2UxM2EiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjEzQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.ytCocM8MI24dN_JU4JSo9JZ1xQdwLSnFPGfTRICMcbM",
+      "responseTime": 4997
+    },
+    "purchase_user_1": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.148Z",
+      "userId": 1,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_22": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.149Z",
+      "userId": 22,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_19": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.188Z",
+      "userId": 19,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_13": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.197Z",
+      "userId": 13,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_10": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.229Z",
+      "userId": 10,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI0ZTc0ODI5Yi03YjZmLTQ4ZGUtODg2Ny1jMGJkMmExNjBhYmQiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjEwQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.FBwgvgB3fxM8uCngJhi-T5Wwu640QR_cjv2lh9H2qik",
+      "responseTime": 5187
+    },
+    "auth_user_23": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.242Z",
+      "userId": 23,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyOWRmYzc0OC1mMDMyLTQ0ZDAtOTRhZC01YmU3OGFjNjM5MWUiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjIzQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.NY48DweltQNSU7aaAoKYF8eb3BNtv8mI5lcyAWquGJk",
+      "responseTime": 5188
+    },
+    "auth_user_7": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.273Z",
+      "userId": 7,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIwZTUxMjZlZC1jYWU4LTRkZDItYTIwOC01NTQwYTBkYTY1YjAiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjdAdGVzdC5hbmltYWxzLmdyb3VwIiwiaWF0IjoxNzU0MzI5NjQ4LCJleHAiOjE3NTQ5MzQ0NDh9.yap6r_f358PHvqgaWWuOzntBuOn9kx17UCeP2xJiXLA",
+      "responseTime": 5234
+    },
+    "auth_user_3": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.287Z",
+      "userId": 3,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJmYTc5YTdhYS03ODMxLTRmOTgtYWI1Yy02OWRkNmQ2MmFlN2UiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjNAdGVzdC5hbmltYWxzLmdyb3VwIiwiaWF0IjoxNzU0MzI5NjQ4LCJleHAiOjE3NTQ5MzQ0NDh9.BzLH-K3Q1vyo-_aIRby18_5aOw-Fxs8quKGEGzOT3MU",
+      "responseTime": 5252
+    },
+    "purchase_user_10": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.420Z",
+      "userId": 10,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_23": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.441Z",
+      "userId": 23,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_7": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.445Z",
+      "userId": 7,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_3": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.457Z",
+      "userId": 3,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_27": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.511Z",
+      "userId": 27,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJiMzVjNDIyZC02YmQwLTRlNzItODZjNi05Zjk3YmVlNGJhMzEiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjI3QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.qtl3IjFUC4PW9n6qyvHNtjJE3W95d-7d27BY8mq2d6U",
+      "responseTime": 5454
+    },
+    "auth_user_25": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.544Z",
+      "userId": 25,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIxYWRjYjc0OC02ODEyLTRiNTQtYmNjYS1hMTUzYjlkMWVjNWEiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjI1QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.X03NXXQEBUxAZvZcLGEoUGCDMGIBSp6GyO4qqYN-qRk",
+      "responseTime": 5488
+    },
+    "auth_user_28": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.548Z",
+      "userId": 28,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2MGQ5MWFiMi0wM2IxLTRjOTUtYjdkYy1hYWVkZmU5ZTM3MmYiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjI4QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.tnWwkuM2w3wvpf1X1mqJySoU_p60NPjkmVytSQfbDt4",
+      "responseTime": 5491
+    },
+    "auth_user_15": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.564Z",
+      "userId": 15,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI5MjA0ZGYyZi1mZWM5LTQzMzgtYTA5My1iZDUyNzNjOTE1N2MiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjE1QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.G7OkeH6UNgj5IrQz0Ou0qRfR65uEmMalehQRzVd4zWc",
+      "responseTime": 5517
+    },
+    "purchase_user_27": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.676Z",
+      "userId": 27,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_25": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.709Z",
+      "userId": 25,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_28": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.716Z",
+      "userId": 28,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_15": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.726Z",
+      "userId": 15,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_26": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.762Z",
+      "userId": 26,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI4ZmJkZmMxZi1kNWY3LTQyNzAtOWQxNy0yN2Q5Nzg5NTZmNzEiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjI2QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.1m0FrChbpAHWoGIde5GX00cs9j1Ipm9GPd8pViJuHYI",
+      "responseTime": 5705
+    },
+    "auth_user_24": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.803Z",
+      "userId": 24,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjNDkwNGFlZi04ZWNlLTQ4ODUtOTQ5OC0yMDQ0OGRkNGVkZjUiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjI0QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.3vpv58clEniVklj3_NaLPuc2qCv5o_y2rAYaPuT-bvE",
+      "responseTime": 5748
+    },
+    "auth_user_34": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.815Z",
+      "userId": 34,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI3ZDYyMjFjOC1mMjYwLTQyMzUtODA2ZS0wZWM2YjU5NjU0MWQiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjM0QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.ImXFJ5xbA8wS-7ZHgdWWpaCv__c0j-7G8ZI_HAQXOzY",
+      "responseTime": 5753
+    },
+    "auth_user_31": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:28.817Z",
+      "userId": 31,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIxMDc4ODg0Mi02ZmY5LTRiYWItODc3YS0wNDM3NTI4ZjI3MGQiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjMxQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OCwiZXhwIjoxNzU0OTM0NDQ4fQ.KI5rd5j9YCvNCTs-A142AAF-tJnJD1y6d1HfHjp9h-Q",
+      "responseTime": 5758
+    },
+    "purchase_user_26": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.918Z",
+      "userId": 26,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_24": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.962Z",
+      "userId": 24,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_34": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.974Z",
+      "userId": 34,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_31": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:28.977Z",
+      "userId": 31,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_37": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.011Z",
+      "userId": 37,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJkMmI3YmE5ZC1iNDkyLTRlODAtODk2My0yYTM4OTQyOWJiODkiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjM3QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.TFkta5TeCOcLqocxt-PXbk9KirmwVmvJKam7TLXeyyI",
+      "responseTime": 5947
+    },
+    "auth_user_30": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.057Z",
+      "userId": 30,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI0MGFjYTFkNy04YTQwLTQ5MjgtYmYxYy00MDY5ZmQ1NmQyM2EiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjMwQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.39R_x3nREwz8I77Hpd66KYRZWjDplqoqAYm2INOcALQ",
+      "responseTime": 5997
+    },
+    "auth_user_40": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.068Z",
+      "userId": 40,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJhOWVhYzE5My1hNmYwLTQ2ZmMtYWFkNC0yNDBiZWIzZDRkMDUiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjQwQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.5LISOtUQioKPNf6mKkNxUHNujY9iJBL3ffM6eyeSnxo",
+      "responseTime": 6001
+    },
+    "auth_user_39": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.074Z",
+      "userId": 39,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIwZDRmZjI3OC1hNWM2LTRmNjQtYmI5Ni01ZDM1YTg3ZjAwNDkiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjM5QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.gQIzXoiUtN7QX6ZXclxr4ZjpI4UIzDJntkaJwsj3wYc",
+      "responseTime": 6007
+    },
+    "purchase_user_37": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.175Z",
+      "userId": 37,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_30": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.224Z",
+      "userId": 30,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_40": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.232Z",
+      "userId": 40,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_39": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.236Z",
+      "userId": 39,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_36": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.267Z",
+      "userId": 36,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyODY3NWNjMS1iY2ZjLTRmNjAtODQ1Yi0zZWFmOWJjM2YxMTMiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjM2QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.YfRWqma6smvaphGl0lE1km9EHzRPMebHVGiwK9hFHWs",
+      "responseTime": 6205
+    },
+    "auth_user_32": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.317Z",
+      "userId": 32,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJiZTZmMTVkYi02YzUxLTQ1NDMtOWI3Zi00ODYxYzBhODkzOTEiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjMyQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.7r5AOHwLQ8g8zhIewTYjLtAPJsmVlBMdCjQqSAnRhEY",
+      "responseTime": 6256
+    },
+    "auth_user_41": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.337Z",
+      "userId": 41,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1YmEzODFkOS00MDJjLTQwYmQtOTUxNy1jZjFmZDNmODFkNjgiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjQxQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.525pCwn1YGSJAgmPSkRj3k8PxqoyTr2V2cdpoUOHkbU",
+      "responseTime": 6269
+    },
+    "auth_user_35": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.393Z",
+      "userId": 35,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI3YzY1ZGUzOC1hZGQ3LTQxMzEtODViNC1kN2NhOTM2NGQwZTgiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjM1QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.gaWzUfyFaZmCiLnCq_IE1yDK5nXQcS9R4em9A5eHW08",
+      "responseTime": 6331
+    },
+    "purchase_user_36": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.430Z",
+      "userId": 36,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_32": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.479Z",
+      "userId": 32,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_41": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.495Z",
+      "userId": 41,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_38": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.539Z",
+      "userId": 38,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI5ODRmMTJiYS05YTU2LTQ2ZWEtYjkyMi1mMDlhNWIxN2FjMzIiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjM4QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.MYoL2yQ-ep1KleXrzoHa7QVkffKdkVqDt_wRicvat24",
+      "responseTime": 6472
+    },
+    "purchase_user_35": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.555Z",
+      "userId": 35,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_29": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.587Z",
+      "userId": 29,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJlNDU5NDlmNC1jNzNjLTQ5NzgtYmIyNy04NjU3MzQ1NWZlYzMiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjI5QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.I_DclECs747uAYYq5U0zjhdF_FIbay7ismXwN30hSbQ",
+      "responseTime": 6529
+    },
+    "auth_user_42": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.611Z",
+      "userId": 42,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI3OTU0NzU2Ni1jMDE1LTQ2OGEtYTU0NC0yZWM2MmIzNDY1MTMiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjQyQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.RQ9BiMjMNyuzXfApVgjxJmfkrz3lQyftHg5czM7LIIE",
+      "responseTime": 6543
+    },
+    "purchase_user_38": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.700Z",
+      "userId": 38,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_33": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.705Z",
+      "userId": 33,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1YTFlYjk5Ni01YmEzLTQ1ZTYtOTE1Ni1hZjc2Mzk3MmNjNzgiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjMzQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.I-IWk6TGA19ImiorhvFkvhEsgTtYhs7nX7Srcm724fk",
+      "responseTime": 6644
+    },
+    "purchase_user_29": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.746Z",
+      "userId": 29,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_42": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.768Z",
+      "userId": 42,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_44": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.822Z",
+      "userId": 44,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIwMzJjNjEwYS03NDA3LTQ5ZDItOWRjNS0wMDJjZTUyMjA0NzIiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjQ0QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.7nA5FNGSgdeWD-0yUAlBoDv_gtPgivyCxi8pqJzAWLI",
+      "responseTime": 6753
+    },
+    "auth_user_47": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.854Z",
+      "userId": 47,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI5ZTg1NjE2ZC05MjdhLTRlYWYtODhkZC1hMDA1NDlkYjY1ZDEiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjQ3QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.eTR4u6ZlQ5SSfLZkMQUAuBQmUBrasJsHewrv7afsm2Q",
+      "responseTime": 6781
+    },
+    "purchase_user_33": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.867Z",
+      "userId": 33,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_43": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.892Z",
+      "userId": 43,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI1OTQ0YTk5Mi0xZmRhLTQxOTUtOGYxMi1mZGZjM2Q5ODI5NGEiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjQzQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.DRXk1PekhjDlWQeJLx0CnbivZp9QHQrFmBOpbVNuWxA",
+      "responseTime": 6823
+    },
+    "auth_user_48": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:29.958Z",
+      "userId": 48,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI0ZjI1OGJhYy0zMTU2LTRhYzktOWI2Zi0xNWJiOGU5OTVlOGQiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjQ4QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY0OSwiZXhwIjoxNzU0OTM0NDQ5fQ.XA_Pt2-Lppv0mMLjQb1ZGNeHLGg7_PyjUeRpChn037I",
+      "responseTime": 6885
+    },
+    "purchase_user_44": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:29.981Z",
+      "userId": 44,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_47": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:30.021Z",
+      "userId": 47,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_43": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:30.057Z",
+      "userId": 43,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_45": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:30.100Z",
+      "userId": 45,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJiNWQ4OTM3Yy0yM2I0LTQ3ZmEtYmI4YS1hNTFiNWFjNWVmOGUiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjQ1QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY1MCwiZXhwIjoxNzU0OTM0NDUwfQ.5DGTjxKRmpXbO-P7uqQQP0XY4-pk_cUsznjkwnIx4Fg",
+      "responseTime": 7030
+    },
+    "auth_user_46": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:30.109Z",
+      "userId": 46,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIzNzEyMWYwOS0wODY0LTQxMTEtODhhYS1kN2Q5OTUyN2U1ZjkiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjQ2QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY1MCwiZXhwIjoxNzU0OTM0NDUwfQ.kg7iZ_Rh4e9S9kJkodEiwSegKqXvkYNxeFdOjsa9Ar0",
+      "responseTime": 7038
+    },
+    "purchase_user_48": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:30.114Z",
+      "userId": 48,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_49": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:30.177Z",
+      "userId": 49,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIzOTc3MDJiMC0wZTlmLTRjZGYtYTg4Zi03ZWMxM2ZjYWJmZmEiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjQ5QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY1MCwiZXhwIjoxNzU0OTM0NDUwfQ.SQ57eCFAx56UcKUS4N6hoDJbs3rVlor6IqSgGdTNckE",
+      "responseTime": 7104
+    },
+    "auth_user_50": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:30.227Z",
+      "userId": 50,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIxOTg0MmE3NS0zOGJlLTRhZTgtOTEzZS1jMGQzNWJkZmVmMDkiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjUwQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY1MCwiZXhwIjoxNzU0OTM0NDUwfQ.-klG86HD1RRJTNwP37xEPX-ePHSGSa8d1QzfsqZ9EW8",
+      "responseTime": 7152
+    },
+    "purchase_user_45": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:30.263Z",
+      "userId": 45,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_46": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:30.265Z",
+      "userId": 46,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_49": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:30.343Z",
+      "userId": 49,
+      "error": "Purchase failed: Unknown error"
+    },
+    "auth_user_11": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:30.361Z",
+      "userId": 11,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2MTQxNDEwOS1kY2YwLTRlMjQtYWQyNi0zN2IzM2UyODU2MDMiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjExQHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY1MCwiZXhwIjoxNzU0OTM0NDUwfQ.iZs7RqnTNj9-kKD1UhqSA-OTgyXBdZCAgmWNhgaHrd8",
+      "responseTime": 7318
+    },
+    "auth_user_14": {
+      "success": true,
+      "timestamp": "2025-08-04T17:47:30.367Z",
+      "userId": 14,
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJiYTljMjgzOS1iOGQ2LTRkYTUtYWQ1Ny1iNDQ5MzExMDk3MTEiLCJyb2xlIjoiYnV5ZXIiLCJlbWFpbCI6InN0cmVzcy51c2VyLjE0QHRlc3QuYW5pbWFscy5ncm91cCIsImlhdCI6MTc1NDMyOTY1MCwiZXhwIjoxNzU0OTM0NDUwfQ.phSMDt8ZxYMFMwFwpYkJTNiR6hqJjHjPVTlrZrqB0Fk",
+      "responseTime": 7319
+    },
+    "purchase_user_50": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:30.393Z",
+      "userId": 50,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_11": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:30.521Z",
+      "userId": 11,
+      "error": "Purchase failed: Unknown error"
+    },
+    "purchase_user_14": {
+      "success": false,
+      "timestamp": "2025-08-04T17:47:30.523Z",
+      "userId": 14,
+      "error": "Purchase failed: Unknown error"
+    }
+  }
+}

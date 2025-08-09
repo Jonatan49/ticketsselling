@@ -1,0 +1,391 @@
+{
+	"info": {
+		"name": "ANIMALS GROUP - Phase 1 Rep Manager API",
+		"description": "Comprehensive API testing collection for Rep Manager Dashboard backend endpoints",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:5000",
+			"type": "string"
+		},
+		{
+			"key": "manager_id",
+			"value": "manager-001",
+			"type": "string"
+		},
+		{
+			"key": "rep_id",
+			"value": "b752606f-8ede-480c-be3c-95edafaff63e",
+			"type": "string"
+		},
+		{
+			"key": "event_id",
+			"value": "3",
+			"type": "string"
+		},
+		{
+			"key": "auth_token",
+			"value": "manager_manager-001",
+			"type": "string"
+		}
+	],
+	"item": [
+		{
+			"name": "Rep Management",
+			"item": [
+				{
+					"name": "Get Manager Reps",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?page=1&limit=20",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "20"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Manager Reps - Filtered by Event",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?eventId={{event_id}}",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "eventId",
+									"value": "{{event_id}}"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Manager Reps - Search",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?search=יונתן",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "search",
+									"value": "יונתן"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Manager Reps - Status Filter",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?status=active",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "status",
+									"value": "active"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Rep Performance",
+			"item": [
+				{
+					"name": "Get Rep Performance Details",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/{{rep_id}}/performance",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "{{rep_id}}", "performance"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Event Management",
+			"item": [
+				{
+					"name": "Get Event Reps",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/events/{{event_id}}/reps",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "events", "{{event_id}}", "reps"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Assignment Management",
+			"item": [
+				{
+					"name": "Assign Rep to Event",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"repId\": \"{{rep_id}}\",\n  \"eventId\": \"{{event_id}}\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/assign",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "assign"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Unassign Rep from Event",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/{{rep_id}}/unassign?eventId={{event_id}}",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "{{rep_id}}", "unassign"],
+							"query": [
+								{
+									"key": "eventId",
+									"value": "{{event_id}}"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Security Tests",
+			"item": [
+				{
+					"name": "Unauthorized Access Test",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Cross-Manager Access Test",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer manager_other-manager",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Error Handling Tests",
+			"item": [
+				{
+					"name": "Invalid Request Body",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"invalid\": \"data\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/assign",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "assign"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Non-existent Rep Performance",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/non-existent-rep/performance",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "non-existent-rep", "performance"]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

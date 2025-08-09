@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Google Maps API Test</title>
+</head>
+<body>
+    <h1>Testing Google Maps API</h1>
+    <div id="status">Loading...</div>
+    
+    <script>
+        const apiKey = 'AIzaSyCUvdbRYvkWk7JqV8gXrJyJ7aZjEIGaZws';
+        
+        function initMap() {
+            console.log('✅ Google Maps API loaded successfully!');
+            document.getElementById('status').innerHTML = '✅ Google Maps API loaded successfully!';
+            
+            // בדיקת Places API
+            if (google && google.maps && google.maps.places) {
+                console.log('✅ Places API is available!');
+                document.getElementById('status').innerHTML += '<br>✅ Places API is available!';
+                
+                // יצירת AutocompleteService לבדיקה
+                const service = new google.maps.places.AutocompleteService();
+                service.getPlacePredictions({
+                    input: 'תל אביב',
+                    componentRestrictions: { country: 'IL' }
+                }, (predictions, status) => {
+                    if (status === google.maps.places.PlacesServiceStatus.OK) {
+                        console.log('✅ Places API working! Found predictions:', predictions.length);
+                        document.getElementById('status').innerHTML += '<br>✅ Places API working! Found ' + predictions.length + ' results for "תל אביב"';
+                    } else {
+                        console.error('❌ Places API error:', status);
+                        document.getElementById('status').innerHTML += '<br>❌ Places API error: ' + status;
+                    }
+                });
+            } else {
+                console.error('❌ Places API not available');
+                document.getElementById('status').innerHTML += '<br>❌ Places API not available';
+            }
+        }
+        
+        function handleError(error) {
+            console.error('❌ Failed to load Google Maps API:', error);
+            document.getElementById('status').innerHTML = '❌ Failed to load Google Maps API';
+        }
+        
+        // טעינת הסקריפט
+        const script = document.createElement('script');
+        script.src = `https://maps.googleapis.com/maps/api/js?key=${apiKey}&libraries=places&callback=initMap`;
+        script.onerror = handleError;
+        document.head.appendChild(script);
+    </script>
+</body>
+</html>

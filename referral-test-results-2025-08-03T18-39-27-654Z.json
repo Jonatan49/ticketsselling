@@ -1,0 +1,353 @@
+{
+  "testSummary": {
+    "totalTests": 40,
+    "successCount": 0,
+    "failureCount": 40,
+    "successRate": 0,
+    "timestamp": "2025-08-03T18:39:27.654Z"
+  },
+  "codeBreakdown": {
+    "MANAGER_0002": {
+      "success": 0,
+      "total": 4
+    },
+    "REP_0003": {
+      "success": 0,
+      "total": 4
+    },
+    "MANAGER_0001": {
+      "success": 0,
+      "total": 5
+    },
+    "REP_0001": {
+      "success": 0,
+      "total": 6
+    },
+    "REP_0005": {
+      "success": 0,
+      "total": 5
+    },
+    "REP_0004": {
+      "success": 0,
+      "total": 5
+    },
+    "MANAGER_0003": {
+      "success": 0,
+      "total": 4
+    },
+    "REP_0002": {
+      "success": 0,
+      "total": 1
+    },
+    "REP_9999": {
+      "success": 0,
+      "total": 1
+    },
+    "MANAGER_9999": {
+      "success": 0,
+      "total": 1
+    },
+    "INVALID_CODE": {
+      "success": 0,
+      "total": 1
+    },
+    "": {
+      "success": 0,
+      "total": 1
+    },
+    "rep_lowercase": {
+      "success": 0,
+      "total": 1
+    },
+    "REP_SPECIAL!@#": {
+      "success": 0,
+      "total": 1
+    }
+  },
+  "trackingMethodStats": {
+    "directTracking": 0,
+    "backupTracking": 0
+  },
+  "detailedResults": [
+    {
+      "testNumber": 1,
+      "referralCode": "MANAGER_0002",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:21.509Z"
+    },
+    {
+      "testNumber": 2,
+      "referralCode": "REP_0003",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:21.511Z"
+    },
+    {
+      "testNumber": 3,
+      "referralCode": "MANAGER_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:21.512Z"
+    },
+    {
+      "testNumber": 4,
+      "referralCode": "REP_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:21.513Z"
+    },
+    {
+      "testNumber": 5,
+      "referralCode": "REP_0005",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:21.514Z"
+    },
+    {
+      "testNumber": 6,
+      "referralCode": "REP_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:21.515Z"
+    },
+    {
+      "testNumber": 7,
+      "referralCode": "MANAGER_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:21.515Z"
+    },
+    {
+      "testNumber": 8,
+      "referralCode": "MANAGER_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:21.516Z"
+    },
+    {
+      "testNumber": 9,
+      "referralCode": "REP_0004",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:21.517Z"
+    },
+    {
+      "testNumber": 10,
+      "referralCode": "REP_0003",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:21.518Z"
+    },
+    {
+      "testNumber": 11,
+      "referralCode": "MANAGER_0003",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:23.555Z"
+    },
+    {
+      "testNumber": 12,
+      "referralCode": "MANAGER_0002",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:23.556Z"
+    },
+    {
+      "testNumber": 13,
+      "referralCode": "REP_0003",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:23.556Z"
+    },
+    {
+      "testNumber": 14,
+      "referralCode": "REP_0005",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:23.557Z"
+    },
+    {
+      "testNumber": 15,
+      "referralCode": "REP_0004",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:23.558Z"
+    },
+    {
+      "testNumber": 16,
+      "referralCode": "REP_0004",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:23.559Z"
+    },
+    {
+      "testNumber": 17,
+      "referralCode": "REP_0004",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:23.564Z"
+    },
+    {
+      "testNumber": 18,
+      "referralCode": "MANAGER_0002",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:23.565Z"
+    },
+    {
+      "testNumber": 19,
+      "referralCode": "REP_0005",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:23.565Z"
+    },
+    {
+      "testNumber": 20,
+      "referralCode": "MANAGER_0003",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:23.566Z"
+    },
+    {
+      "testNumber": 21,
+      "referralCode": "REP_0004",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:25.602Z"
+    },
+    {
+      "testNumber": 22,
+      "referralCode": "MANAGER_0003",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:25.603Z"
+    },
+    {
+      "testNumber": 23,
+      "referralCode": "MANAGER_0002",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:25.603Z"
+    },
+    {
+      "testNumber": 24,
+      "referralCode": "REP_0005",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:25.604Z"
+    },
+    {
+      "testNumber": 25,
+      "referralCode": "MANAGER_0003",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:25.605Z"
+    },
+    {
+      "testNumber": 26,
+      "referralCode": "REP_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:25.605Z"
+    },
+    {
+      "testNumber": 27,
+      "referralCode": "MANAGER_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:25.606Z"
+    },
+    {
+      "testNumber": 28,
+      "referralCode": "REP_0002",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:25.606Z"
+    },
+    {
+      "testNumber": 29,
+      "referralCode": "REP_0005",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:25.607Z"
+    },
+    {
+      "testNumber": 30,
+      "referralCode": "REP_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:25.607Z"
+    },
+    {
+      "testNumber": 31,
+      "referralCode": "REP_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:27.635Z"
+    },
+    {
+      "testNumber": 32,
+      "referralCode": "REP_0003",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:27.636Z"
+    },
+    {
+      "testNumber": 33,
+      "referralCode": "REP_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:27.637Z"
+    },
+    {
+      "testNumber": 34,
+      "referralCode": "MANAGER_0001",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:27.638Z"
+    },
+    {
+      "testNumber": 35,
+      "referralCode": "REP_9999",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:27.639Z"
+    },
+    {
+      "testNumber": 36,
+      "referralCode": "MANAGER_9999",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:27.639Z"
+    },
+    {
+      "testNumber": 37,
+      "referralCode": "INVALID_CODE",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:27.640Z"
+    },
+    {
+      "testNumber": 38,
+      "referralCode": "",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:27.642Z"
+    },
+    {
+      "testNumber": 39,
+      "referralCode": "rep_lowercase",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:27.643Z"
+    },
+    {
+      "testNumber": 40,
+      "referralCode": "REP_SPECIAL!@#",
+      "error": "write EPROTO C01D4075D87F0000:error:0A0000C6:SSL routines:tls_get_more_records:packet length too long:ssl/record/methods/tls_common.c:662:\n",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:27.646Z"
+    }
+  ]
+}

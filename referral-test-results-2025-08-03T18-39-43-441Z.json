@@ -1,0 +1,353 @@
+{
+  "testSummary": {
+    "totalTests": 40,
+    "successCount": 0,
+    "failureCount": 40,
+    "successRate": 0,
+    "timestamp": "2025-08-03T18:39:43.442Z"
+  },
+  "codeBreakdown": {
+    "REP_0002": {
+      "success": 0,
+      "total": 3
+    },
+    "MANAGER_0001": {
+      "success": 0,
+      "total": 7
+    },
+    "REP_0001": {
+      "success": 0,
+      "total": 5
+    },
+    "REP_0004": {
+      "success": 0,
+      "total": 6
+    },
+    "MANAGER_0003": {
+      "success": 0,
+      "total": 3
+    },
+    "REP_0003": {
+      "success": 0,
+      "total": 3
+    },
+    "MANAGER_0002": {
+      "success": 0,
+      "total": 4
+    },
+    "REP_0005": {
+      "success": 0,
+      "total": 3
+    },
+    "REP_9999": {
+      "success": 0,
+      "total": 1
+    },
+    "MANAGER_9999": {
+      "success": 0,
+      "total": 1
+    },
+    "": {
+      "success": 0,
+      "total": 1
+    },
+    "INVALID_CODE": {
+      "success": 0,
+      "total": 1
+    },
+    "rep_lowercase": {
+      "success": 0,
+      "total": 1
+    },
+    "REP_SPECIAL!@#": {
+      "success": 0,
+      "total": 1
+    }
+  },
+  "trackingMethodStats": {
+    "directTracking": 0,
+    "backupTracking": 0
+  },
+  "detailedResults": [
+    {
+      "testNumber": 2,
+      "referralCode": "REP_0002",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:37.299Z"
+    },
+    {
+      "testNumber": 1,
+      "referralCode": "MANAGER_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:37.305Z"
+    },
+    {
+      "testNumber": 4,
+      "referralCode": "REP_0002",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:37.306Z"
+    },
+    {
+      "testNumber": 3,
+      "referralCode": "REP_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:37.307Z"
+    },
+    {
+      "testNumber": 5,
+      "referralCode": "REP_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:37.308Z"
+    },
+    {
+      "testNumber": 6,
+      "referralCode": "REP_0004",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:37.309Z"
+    },
+    {
+      "testNumber": 9,
+      "referralCode": "REP_0002",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:37.319Z"
+    },
+    {
+      "testNumber": 7,
+      "referralCode": "MANAGER_0003",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:37.319Z"
+    },
+    {
+      "testNumber": 8,
+      "referralCode": "REP_0003",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:37.320Z"
+    },
+    {
+      "testNumber": 10,
+      "referralCode": "REP_0004",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:37.323Z"
+    },
+    {
+      "testNumber": 11,
+      "referralCode": "MANAGER_0002",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:39.351Z"
+    },
+    {
+      "testNumber": 12,
+      "referralCode": "REP_0004",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:39.351Z"
+    },
+    {
+      "testNumber": 13,
+      "referralCode": "REP_0003",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:39.352Z"
+    },
+    {
+      "testNumber": 14,
+      "referralCode": "REP_0004",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:39.353Z"
+    },
+    {
+      "testNumber": 15,
+      "referralCode": "REP_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:39.359Z"
+    },
+    {
+      "testNumber": 16,
+      "referralCode": "MANAGER_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:39.359Z"
+    },
+    {
+      "testNumber": 17,
+      "referralCode": "MANAGER_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:39.360Z"
+    },
+    {
+      "testNumber": 18,
+      "referralCode": "MANAGER_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:39.361Z"
+    },
+    {
+      "testNumber": 19,
+      "referralCode": "MANAGER_0003",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:39.361Z"
+    },
+    {
+      "testNumber": 20,
+      "referralCode": "MANAGER_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:39.362Z"
+    },
+    {
+      "testNumber": 21,
+      "referralCode": "MANAGER_0002",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:41.382Z"
+    },
+    {
+      "testNumber": 22,
+      "referralCode": "MANAGER_0002",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:41.383Z"
+    },
+    {
+      "testNumber": 24,
+      "referralCode": "MANAGER_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:41.383Z"
+    },
+    {
+      "testNumber": 23,
+      "referralCode": "REP_0003",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:41.384Z"
+    },
+    {
+      "testNumber": 25,
+      "referralCode": "REP_0004",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:41.385Z"
+    },
+    {
+      "testNumber": 26,
+      "referralCode": "REP_0005",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:41.385Z"
+    },
+    {
+      "testNumber": 27,
+      "referralCode": "MANAGER_0002",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:41.388Z"
+    },
+    {
+      "testNumber": 28,
+      "referralCode": "MANAGER_0003",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:41.389Z"
+    },
+    {
+      "testNumber": 29,
+      "referralCode": "REP_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:41.389Z"
+    },
+    {
+      "testNumber": 30,
+      "referralCode": "REP_0005",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:41.390Z"
+    },
+    {
+      "testNumber": 31,
+      "referralCode": "REP_0005",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:43.423Z"
+    },
+    {
+      "testNumber": 32,
+      "referralCode": "REP_0004",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:43.424Z"
+    },
+    {
+      "testNumber": 33,
+      "referralCode": "REP_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:43.425Z"
+    },
+    {
+      "testNumber": 34,
+      "referralCode": "MANAGER_0001",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:43.426Z"
+    },
+    {
+      "testNumber": 35,
+      "referralCode": "REP_9999",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:43.427Z"
+    },
+    {
+      "testNumber": 36,
+      "referralCode": "MANAGER_9999",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:43.428Z"
+    },
+    {
+      "testNumber": 38,
+      "referralCode": "",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:43.432Z"
+    },
+    {
+      "testNumber": 37,
+      "referralCode": "INVALID_CODE",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:43.432Z"
+    },
+    {
+      "testNumber": 39,
+      "referralCode": "rep_lowercase",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:43.433Z"
+    },
+    {
+      "testNumber": 40,
+      "referralCode": "REP_SPECIAL!@#",
+      "error": "No ticket ID received from purchase",
+      "overallSuccess": false,
+      "timestamp": "2025-08-03T18:39:43.434Z"
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+	"info": {
+		"name": "ANIMALS GROUP - RepManagementTable Assignment Operations",
+		"description": "Complete test suite for RepManagementTable assign/unassign functionality with RepAssignmentModal integration",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:5000",
+			"type": "string"
+		},
+		{
+			"key": "manager_id",
+			"value": "manager-001",
+			"type": "string"
+		},
+		{
+			"key": "rep_id",
+			"value": "b752606f-8ede-480c-be3c-95edafaff63e",
+			"type": "string",
+			"description": "יונתן כהן"
+		},
+		{
+			"key": "event_id",
+			"value": "3",
+			"type": "string",
+			"description": "Beach Party Eilat - VIP Edition"
+		},
+		{
+			"key": "auth_token",
+			"value": "manager_manager-001",
+			"type": "string"
+		}
+	],
+	"item": [
+		{
+			"name": "Pre-Test Setup",
+			"item": [
+				{
+					"name": "Get Current Rep Assignments",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?page=1&limit=20",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "20"
+								}
+							]
+						},
+						"description": "Check current assignments before testing - baseline for RepManagementTable"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Status code is 200', function () {",
+									"    pm.response.to.have.status(200);",
+									"});",
+									"",
+									"pm.test('Response contains reps data', function () {",
+									"    const jsonData = pm.response.json();",
+									"    pm.expect(jsonData).to.have.property('reps');",
+									"    pm.expect(jsonData.reps).to.be.an('array');",
+									"});",
+									"",
+									"// Store initial assignment count for comparison",
+									"const jsonData = pm.response.json();",
+									"const targetRep = jsonData.reps.find(rep => rep.id === pm.variables.get('rep_id'));",
+									"if (targetRep) {",
+									"    pm.globals.set('initial_assignments', targetRep.assignedEvents.length);",
+									"    console.log('Initial assignments count:', targetRep.assignedEvents.length);",
+									"}"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Assignment Operations",
+			"item": [
+				{
+					"name": "Assign Rep to Event",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"repId\": \"{{rep_id}}\",\n    \"eventId\": \"{{event_id}}\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/assign",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "assign"]
+						},
+						"description": "Assign rep to event - primary RepManagementTable functionality"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Assignment successful', function () {",
+									"    pm.response.to.have.status(200);",
+									"});",
+									"",
+									"pm.test('Response contains success confirmation', function () {",
+									"    const jsonData = pm.response.json();",
+									"    pm.expect(jsonData).to.have.property('success', true);",
+									"    pm.expect(jsonData).to.have.property('message');",
+									"});",
+									"",
+									"pm.test('Assignment data returned', function () {",
+									"    const jsonData = pm.response.json();",
+									"    if (jsonData.assignment) {",
+									"        pm.expect(jsonData.assignment).to.have.property('userId', pm.variables.get('rep_id'));",
+									"        pm.expect(jsonData.assignment).to.have.property('eventId', pm.variables.get('event_id'));",
+									"    }",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				},
+				{
+					"name": "Verify Assignment Success",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?page=1&limit=20",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "20"
+								}
+							]
+						},
+						"description": "Verify RepManagementTable shows updated assignments"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Assignment reflected in rep data', function () {",
+									"    pm.response.to.have.status(200);",
+									"    const jsonData = pm.response.json();",
+									"    const targetRep = jsonData.reps.find(rep => rep.id === pm.variables.get('rep_id'));",
+									"    ",
+									"    pm.expect(targetRep).to.exist;",
+									"    pm.expect(targetRep.assignedEvents).to.include(pm.variables.get('event_id'));",
+									"    ",
+									"    console.log('Rep now assigned to events:', targetRep.assignedEvents);",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				},
+				{
+					"name": "Reassign Same Rep to Same Event (Idempotent)",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"repId\": \"{{rep_id}}\",\n    \"eventId\": \"{{event_id}}\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/assign",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "assign"]
+						},
+						"description": "Test idempotent behavior - should succeed without duplicates"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Idempotent assignment handled gracefully', function () {",
+									"    pm.response.to.have.status(200);",
+									"    const jsonData = pm.response.json();",
+									"    pm.expect(jsonData).to.have.property('success', true);",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				},
+				{
+					"name": "Unassign Rep from Event",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/{{rep_id}}/unassign?eventId={{event_id}}",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "{{rep_id}}", "unassign"],
+							"query": [
+								{
+									"key": "eventId",
+									"value": "{{event_id}}"
+								}
+							]
+						},
+						"description": "Unassign rep from event - RepAssignmentModal functionality"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Unassignment successful', function () {",
+									"    pm.response.to.have.status(200);",
+									"});",
+									"",
+									"pm.test('Unassignment confirmed', function () {",
+									"    const jsonData = pm.response.json();",
+									"    pm.expect(jsonData).to.have.property('success', true);",
+									"    pm.expect(jsonData).to.have.property('message');",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				},
+				{
+					"name": "Verify Unassignment Success",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?page=1&limit=20",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "20"
+								}
+							]
+						},
+						"description": "Verify RepManagementTable shows removed assignment"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Unassignment reflected in rep data', function () {",
+									"    pm.response.to.have.status(200);",
+									"    const jsonData = pm.response.json();",
+									"    const targetRep = jsonData.reps.find(rep => rep.id === pm.variables.get('rep_id'));",
+									"    ",
+									"    pm.expect(targetRep).to.exist;",
+									"    pm.expect(targetRep.assignedEvents).to.not.include(pm.variables.get('event_id'));",
+									"    ",
+									"    console.log('Rep now assigned to events:', targetRep.assignedEvents);",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				},
+				{
+					"name": "Unassign from Non-assigned Event (Idempotent)",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/{{rep_id}}/unassign?eventId={{event_id}}",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "{{rep_id}}", "unassign"],
+							"query": [
+								{
+									"key": "eventId",
+									"value": "{{event_id}}"
+								}
+							]
+						},
+						"description": "Test idempotent unassignment - should succeed even if not assigned"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Idempotent unassignment handled gracefully', function () {",
+									"    pm.response.to.have.status(200);",
+									"    const jsonData = pm.response.json();",
+									"    pm.expect(jsonData).to.have.property('success', true);",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Error Handling Tests",
+			"item": [
+				{
+					"name": "Assign Invalid Rep ID",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"repId\": \"invalid-rep-id\",\n    \"eventId\": \"{{event_id}}\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/assign",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "assign"]
+						},
+						"description": "Test error handling for invalid rep ID"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Invalid rep ID handled properly', function () {",
+									"    pm.expect(pm.response.code).to.be.oneOf([400, 404, 500]);",
+									"});",
+									"",
+									"pm.test('Error message provided', function () {",
+									"    const jsonData = pm.response.json();",
+									"    pm.expect(jsonData).to.have.property('error');",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				},
+				{
+					"name": "Assign to Unauthorized Event",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"repId\": \"{{rep_id}}\",\n    \"eventId\": \"invalid-event-id\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/assign",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "assign"]
+						},
+						"description": "Test error handling for unauthorized event assignment"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Unauthorized event assignment blocked', function () {",
+									"    pm.expect(pm.response.code).to.be.oneOf([403, 404]);",
+									"});",
+									"",
+									"pm.test('Authorization error message provided', function () {",
+									"    const jsonData = pm.response.json();",
+									"    pm.expect(jsonData).to.have.property('error');",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				},
+				{
+					"name": "Assignment without Authorization",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"repId\": \"{{rep_id}}\",\n    \"eventId\": \"{{event_id}}\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/assign",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "assign"]
+						},
+						"description": "Test authentication requirement"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Authentication required', function () {",
+									"    pm.response.to.have.status(401);",
+									"});",
+									"",
+									"pm.test('Authentication error message', function () {",
+									"    const jsonData = pm.response.json();",
+									"    pm.expect(jsonData).to.have.property('error');",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				},
+				{
+					"name": "Invalid JSON Body",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"invalid\": \"data\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/assign",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "assign"]
+						},
+						"description": "Test validation of request body"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Invalid request body rejected', function () {",
+									"    pm.response.to.have.status(400);",
+									"});",
+									"",
+									"pm.test('Validation error details provided', function () {",
+									"    const jsonData = pm.response.json();",
+									"    pm.expect(jsonData).to.have.property('error');",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Performance Tests",
+			"item": [
+				{
+					"name": "Assignment Response Time",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"repId\": \"{{rep_id}}\",\n    \"eventId\": \"{{event_id}}\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/assign",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "assign"]
+						},
+						"description": "Measure assignment operation response time for UX optimization"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Assignment response time acceptable', function () {",
+									"    pm.expect(pm.response.responseTime).to.be.below(1000); // Under 1 second",
+									"});",
+									"",
+									"pm.test('Assignment successful', function () {",
+									"    pm.response.to.have.status(200);",
+									"});",
+									"",
+									"console.log('Assignment response time:', pm.response.responseTime + 'ms');"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				},
+				{
+					"name": "Unassignment Response Time",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps/{{rep_id}}/unassign?eventId={{event_id}}",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps", "{{rep_id}}", "unassign"],
+							"query": [
+								{
+									"key": "eventId",
+									"value": "{{event_id}}"
+								}
+							]
+						},
+						"description": "Measure unassignment operation response time"
+					},
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test('Unassignment response time acceptable', function () {",
+									"    pm.expect(pm.response.responseTime).to.be.below(1000); // Under 1 second",
+									"});",
+									"",
+									"pm.test('Unassignment successful', function () {",
+									"    pm.response.to.have.status(200);",
+									"});",
+									"",
+									"console.log('Unassignment response time:', pm.response.responseTime + 'ms');"
+								],
+								"type": "text/javascript"
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

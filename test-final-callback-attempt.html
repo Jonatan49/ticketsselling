@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>בדיקה אחרונה - Callback URLs מרובים</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            direction: rtl;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a6f);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .content {
+            padding: 30px;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(45deg, #4ecdc4, #44a08d);
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            margin: 10px 5px;
+            transition: transform 0.2s;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .ticket-info {
+            background: #e8f5e8;
+            border: 2px solid #4caf50;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .attempt-info {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 בדיקה אחרונה - Callback URLs מרובים</h1>
+            <p>ניסיון עם מספר פרמטרי callback URLs</p>
+        </div>
+        
+        <div class="content">
+            <div class="ticket-info">
+                <h3>📋 פרטי כרטיס הבדיקה החדש:</h3>
+                <p><strong>מזהה הזמנה:</strong> 2986d12a-2559-4d8d-a213-445e8b621c48</p>
+                <p><strong>לקוח:</strong> יונתן כהן</p>
+                <p><strong>אימייל:</strong> yonatancohen12123@gmail.com</p>
+                <p><strong>סכום:</strong> 99₪</p>
+                <p><strong>אירוע:</strong> מסיבת קיץ ANIMALS GROUP 2025</p>
+                <p><strong>שיטה:</strong> APISign עם callback URLs מרובים</p>
+            </div>
+            
+            <div class="attempt-info">
+                <h4>🔧 מה מנסים הפעם:</h4>
+                <p>הוספתי מספר פרמטרים לAPISign:</p>
+                <ul>
+                    <li>SuccessUrl</li>
+                    <li>FailUrl</li>
+                    <li>CancelUrl</li>
+                    <li>ReturnUrl</li>
+                    <li>NotifyUrl</li>
+                    <li>CallbackUrl</li>
+                    <li>RedirectUrl</li>
+                </ul>
+                <p><strong>מטרה:</strong> לראות אם אחד מהפרמטרים האלה יעבוד</p>
+            </div>
+            
+            <div style="text-align: center; margin: 30px 0;">
+                <h3>🔗 קישור התשלום החדש:</h3>
+                <a href="https://pay.hyp.co.il/p/?Amount=99&ClientLName=%D7%9B%D7%94%D7%9F&ClientName=%D7%99%D7%95%D7%A0%D7%AA%D7%9F&Info=%D7%9B%D7%A8%D7%98%D7%99%D7%A1%20%D7%9C%D7%90%D7%99%D7%A8%D7%95%D7%A2%20-%20%D7%9E%D7%A1%D7%99%D7%91%D7%AA%20%D7%A7%D7%99%D7%A5%20ANIMALS%20GROUP%202025&Masof=4501907028&Order=2986d12a-2559-4d8d-a213-445e8b621c48&UTF8=True&UTF8out=True&action=pay&email=yonatancohen12123%40gmail.com&signature=f6a7f95eb7ae2739ba82d655ad2de7608878880847857f615f2dcb565a3da79c" 
+                   target="_blank" class="button">פתח עמוד תשלום HYP (ניסיון callback מרובים)</a>
+            </div>
+            
+            <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; margin: 20px 0;">
+                <h4>💳 פרטי כרטיס הבדיקה:</h4>
+                <p><strong>מספר כרטיס:</strong> 5326105300985614</p>
+                <p><strong>תוקף:</strong> 12/25</p>
+                <p><strong>CVV:</strong> 125</p>
+                <p><strong>תעודת זהות:</strong> 890108566</p>
+            </div>
+            
+            <div style="background: #f8d7da; border: 2px solid #dc3545; border-radius: 8px; padding: 15px; margin: 20px 0;">
+                <h4>🎯 מה אנחנו מצפים לראות:</h4>
+                <p><strong>אם זה יעבוד:</strong> אחרי התשלום נעבור לשלב 5 במערכת</p>
+                <p><strong>אם זה לא יעבוד:</strong> שוב נקבל "Not Found" כמו קודם</p>
+                <p><strong>במקרה זה:</strong> נצטרך להגדיר ידנית בפורטל HYP</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

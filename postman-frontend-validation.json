@@ -1,0 +1,481 @@
+{
+	"info": {
+		"name": "ANIMALS GROUP - RepFiltersBar Frontend Validation",
+		"description": "Test collection for validating RepFiltersBar React component integration with backend APIs",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:5000",
+			"type": "string"
+		},
+		{
+			"key": "manager_id",
+			"value": "manager-001",
+			"type": "string"
+		},
+		{
+			"key": "auth_token",
+			"value": "manager_manager-001",
+			"type": "string"
+		}
+	],
+	"item": [
+		{
+			"name": "Component Mount Tests",
+			"item": [
+				{
+					"name": "Initial Data Load",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?page=1&limit=20",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "20"
+								}
+							]
+						},
+						"description": "Tests initial component data load when RepFiltersBar mounts"
+					}
+				},
+				{
+					"name": "Available Events for Dropdown",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?page=1&limit=1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "1"
+								}
+							]
+						},
+						"description": "Tests data for populating event filter dropdown"
+					}
+				}
+			]
+		},
+		{
+			"name": "Search Functionality",
+			"item": [
+				{
+					"name": "Hebrew Search - Expert",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?search=מומחה",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "search",
+									"value": "מומחה"
+								}
+							]
+						},
+						"description": "Tests Hebrew search functionality (search for 'expert')"
+					}
+				},
+				{
+					"name": "Hebrew Search - Yonatan",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?search=יונתן",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "search",
+									"value": "יונתן"
+								}
+							]
+						},
+						"description": "Tests Hebrew search for name 'Yonatan'"
+					}
+				},
+				{
+					"name": "Email Search",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?search=expert@animals.com",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "search",
+									"value": "expert@animals.com"
+								}
+							]
+						},
+						"description": "Tests search by email address"
+					}
+				},
+				{
+					"name": "Referral Code Search",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?search=REP_",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "search",
+									"value": "REP_"
+								}
+							]
+						},
+						"description": "Tests search by referral code prefix"
+					}
+				},
+				{
+					"name": "Empty Search Results",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?search=NonExistentRep12345",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "search",
+									"value": "NonExistentRep12345"
+								}
+							]
+						},
+						"description": "Tests empty results state for component"
+					}
+				}
+			]
+		},
+		{
+			"name": "Filter Controls",
+			"item": [
+				{
+					"name": "Filter by Event",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?eventId=3",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "eventId",
+									"value": "3"
+								}
+							]
+						},
+						"description": "Tests event filter dropdown functionality"
+					}
+				},
+				{
+					"name": "Filter by Status - Active",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?status=active",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "status",
+									"value": "active"
+								}
+							]
+						},
+						"description": "Tests status filter for active reps"
+					}
+				},
+				{
+					"name": "Filter by Status - Inactive",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?status=inactive",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "status",
+									"value": "inactive"
+								}
+							]
+						},
+						"description": "Tests status filter for inactive reps"
+					}
+				},
+				{
+					"name": "Combined Filters",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?eventId=3&status=active&search=expert",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "eventId",
+									"value": "3"
+								},
+								{
+									"key": "status",
+									"value": "active"
+								},
+								{
+									"key": "search",
+									"value": "expert"
+								}
+							]
+						},
+						"description": "Tests multiple filters applied simultaneously"
+					}
+				}
+			]
+		},
+		{
+			"name": "Pagination Tests",
+			"item": [
+				{
+					"name": "Page 1, Limit 10",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?page=1&limit=10",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								}
+							]
+						},
+						"description": "Tests pagination with smaller page size"
+					}
+				},
+				{
+					"name": "Page 2, Limit 5",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?page=2&limit=5",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "page",
+									"value": "2"
+								},
+								{
+									"key": "limit",
+									"value": "5"
+								}
+							]
+						},
+						"description": "Tests pagination second page"
+					}
+				}
+			]
+		},
+		{
+			"name": "Error State Tests",
+			"item": [
+				{
+					"name": "Unauthorized Access",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"]
+						},
+						"description": "Tests component error handling for 401 responses"
+					}
+				},
+				{
+					"name": "Invalid Manager ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/invalid-manager-id/reps",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "invalid-manager-id", "reps"]
+						},
+						"description": "Tests component error handling for 403 responses"
+					}
+				}
+			]
+		},
+		{
+			"name": "Performance Tests",
+			"item": [
+				{
+					"name": "Response Time - Basic Load",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"]
+						},
+						"description": "Measure response time for loading state optimization"
+					}
+				},
+				{
+					"name": "Response Time - Search",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{auth_token}}",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/managers/{{manager_id}}/reps?search=test",
+							"host": ["{{base_url}}"],
+							"path": ["api", "managers", "{{manager_id}}", "reps"],
+							"query": [
+								{
+									"key": "search",
+									"value": "test"
+								}
+							]
+						},
+						"description": "Measure response time for debounced search"
+					}
+				}
+			]
+		}
+	]
+}

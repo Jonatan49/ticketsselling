@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>בדיקת HYP ישירה</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            direction: rtl; 
+            padding: 20px;
+            background: #f0f8ff;
+        }
+        .test-container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 800px;
+            margin: 0 auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .url-display {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+            font-family: monospace;
+            word-break: break-all;
+            border: 1px solid #ddd;
+        }
+        .signature-check {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+        .success { background: #d4edda; color: #155724; }
+        .error { background: #f8d7da; color: #721c24; }
+        button {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px 5px;
+            font-size: 16px;
+        }
+        button:hover { background: #218838; }
+        .info { background: #d1ecf1; color: #0c5460; padding: 15px; border-radius: 5px; margin: 15px 0; }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>🔍 בדיקת HYP - ניתוח קישורים</h1>
+        
+        <div class="info">
+            <strong>מטרה:</strong> לבדוק האם המערכת מייצרת קישורי HYP עם חתימה נכונה
+        </div>
+        
+        <button onclick="testPaymentCreation()">יצירת קישור תשלום</button>
+        <button onclick="analyzeResponse()">ניתוח מפורט</button>
+        
+        <div id="result"></div>
+    </div>
+
+    <script>
+        async function testPaymentCreation() {
+            showResult('🔄 יוצר קישור תשלום HYP...', '');
+            
+            try {
+                const testData = {
+                    recordId: 'TEST-SIGNATURE-' + Date.now(),
+                    amount: 99,
+                    currency: 'ILS',
+                    firstName: 'בדיקה',
+                    lastName: 'חתימה',
+                    email: 'test-signature@example.com',
+                    phone: '050-000-0000'
+                };
+
+                const response = await fetch('/api/payments/create', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(testData)
+                });
+
+                const data = await response.json();
+                let resultHtml = '';
+                
+                if (data.payment_url) {
+                    const hasSignature = data.payment_url.includes('signature=');
+                    const signatureMatch = data.payment_url.match(/signature=([^&]+)/);
+                    
+                    resultHtml = `
+                        <h3>✅ קישור נוצר בהצלחה</h3>
+                        <div class="url-display">${data.payment_url}</div>
+                        
+                        <div class="signature-check ${hasSignature ? 'success' : 'error'}">
+                            ${hasSignature ? 
+                                `✅ חתימה נמצאה: ${signatureMatch[1].substring(0, 20)}...` : 
+                                '❌ אין חתימה - HYP ידחה את התשלום'
+                            }
+                        </div>
+                        
+                        <p><strong>מזהה עסקה:</strong> ${data.transactionId}</p>
+                        
+                        ${hasSignature ? 
+                            `<button onclick="window.open('${data.payment_url}', '_blank')">🔗 פתח בדף תשלום HYP</button>` :
+                            '<div class="error">⚠️ לא מומלץ לפתוח - יש בעיה עם החתימה</div>'
+                        }
+                    `;
+                } else {
+                    resultHtml = `
+                        <h3>❌ שגיאה ביצירת קישור</h3>
+                        <div class="error">שגיאה: ${data.error || 'לא ידוע'}</div>
+                        <p>זה בדרך כלל אומר שיש בעיה עם נתוני ההתחברות HYP</p>
+                    `;
+                }
+                
+                showResult(resultHtml, data.payment_url ? 'success' : 'error');
+                
+            } catch (error) {
+                showResult(`❌ שגיאת רשת: ${error.message}`, 'error');
+            }
+        }
+
+        async function analyzeResponse() {
+            showResult('🔍 מבצע ניתוח מפורט...', '');
+            
+            try {
+                // Test with minimal data
+                const response = await fetch('/api/payments/create', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        recordId: 'ANALYZE-' + Date.now(),
+                        amount: 50,
+                        currency: 'ILS',
+                        firstName: 'ניתוח',
+                        lastName: 'מערכת'
+                    })
+                });
+
+                const data = await response.json();
+                
+                const analysis = {
+                    status: response.status,
+                    hasPaymentUrl: !!data.payment_url,
+                    hasSignature: data.payment_url ? data.payment_url.includes('signature=') : false,
+                    errorMessage: data.error || 'אין שגיאה',
+                    urlLength: data.payment_url ? data.payment_url.length : 0
+                };
+                
+                let analysisHtml = `
+                    <h3>📊 ניתוח מפורט</h3>
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <tr><td style="border: 1px solid #ddd; padding: 8px;"><strong>סטטוס HTTP:</strong></td><td style="border: 1px solid #ddd; padding: 8px;">${analysis.status}</td></tr>
+                        <tr><td style="border: 1px solid #ddd; padding: 8px;"><strong>יש קישור תשלום:</strong></td><td style="border: 1px solid #ddd; padding: 8px;">${analysis.hasPaymentUrl ? '✅ כן' : '❌ לא'}</td></tr>
+                        <tr><td style="border: 1px solid #ddd; padding: 8px;"><strong>יש חתימה:</strong></td><td style="border: 1px solid #ddd; padding: 8px;">${analysis.hasSignature ? '✅ כן' : '❌ לא'}</td></tr>
+                        <tr><td style="border: 1px solid #ddd; padding: 8px;"><strong>אורך URL:</strong></td><td style="border: 1px solid #ddd; padding: 8px;">${analysis.urlLength} תווים</td></tr>
+                        <tr><td style="border: 1px solid #ddd; padding: 8px;"><strong>הודעת שגיאה:</strong></td><td style="border: 1px solid #ddd; padding: 8px;">${analysis.errorMessage}</td></tr>
+                    </table>
+                    
+                    <div class="info" style="margin-top: 20px;">
+                        <strong>מסקנה:</strong> 
+                        ${analysis.hasSignature ? 
+                            'המערכת עובדת נכון! HYP יקבל את התשלום.' :
+                            'יש בעיה עם נתוני ההתחברות HYP. החתימה חסרה.'
+                        }
+                    </div>
+                `;
+                
+                showResult(analysisHtml, analysis.hasSignature ? 'success' : 'error');
+                
+            } catch (error) {
+                showResult(`❌ שגיאה בניתוח: ${error.message}`, 'error');
+            }
+        }
+
+        function showResult(html, type = '') {
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = html;
+            resultDiv.className = type;
+        }
+    </script>
+</body>
+</html>

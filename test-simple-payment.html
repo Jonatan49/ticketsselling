@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+    <meta charset="UTF-8">
+    <title>בדיקת תשלום פשוטה</title>
+    <style>
+        body { font-family: Arial, sans-serif; direction: rtl; padding: 20px; }
+        .result { margin: 20px 0; padding: 15px; border-radius: 5px; }
+        .success { background: #d4edda; }
+        .error { background: #f8d7da; }
+        button { padding: 10px 20px; margin: 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>בדיקת תשלום פשוטה</h1>
+    <button onclick="testPayment()">בדיקת תשלום</button>
+    <div id="result"></div>
+
+    <script>
+        async function testPayment() {
+            document.getElementById('result').innerHTML = 'בודק...';
+            
+            try {
+                const response = await fetch('/api/payments/create', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        recordId: 'SIMPLE-' + Date.now(),
+                        amount: 25,
+                        currency: 'ILS',
+                        firstName: 'בדיקה',
+                        lastName: 'פשוטה',
+                        email: 'test@example.com'
+                    })
+                });
+                
+                const text = await response.text();
+                let data;
+                try {
+                    data = JSON.parse(text);
+                } catch (e) {
+                    data = { raw: text };
+                }
+                
+                document.getElementById('result').innerHTML = 
+                    `<div class="result ${response.ok ? 'success' : 'error'}">
+                        <strong>Status:</strong> ${response.status}<br>
+                        <strong>Response:</strong> ${JSON.stringify(data, null, 2)}
+                    </div>`;
+                
+            } catch (error) {
+                document.getElementById('result').innerHTML = 
+                    `<div class="result error">שגיאה: ${error.message}</div>`;
+            }
+        }
+    </script>
+</body>
+</html>

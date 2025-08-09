@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>כרטיס ANIMALS GROUP</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            direction: rtl;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .ticket-card {
+            max-width: 400px;
+            margin: 0 auto;
+            background: white;
+            color: black;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .content {
+            padding: 25px;
+        }
+        .qr-section {
+            text-align: center;
+            margin: 25px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        .event-details {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .buyer-info {
+            background: #fff3e0;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .ticket-id {
+            background: #f5f5f5;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-family: monospace;
+            font-size: 12px;
+            word-break: break-all;
+            margin: 20px 0;
+        }
+        .status-badge {
+            background: #4caf50;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="ticket-card">
+        <div class="header">
+            <h1>🎫 הכרטיס שלך מוכן!</h1>
+            <p>ANIMALS GROUP</p>
+        </div>
+        
+        <div class="content">
+            <div style="text-align: center;">
+                <span class="status-badge">✅ כרטיס פעיל</span>
+            </div>
+            
+            <div class="event-details">
+                <h2 style="color: #1976d2; margin-top: 0;">📅 פרטי האירוע</h2>
+                <p><strong>שם האירוע:</strong> מסיבת קיץ 2025 - חגיגה בלתי נשכחת</p>
+                <p><strong>תאריך:</strong> יום חמישי, 15 באוגוסט 2025</p>
+                <p><strong>שעה:</strong> 19:00</p>
+                <p><strong>מיקום:</strong> פארק הירקון, תל אביב</p>
+                <p><strong>אולם:</strong> אמפיתיאטרון פארק הירקון</p>
+            </div>
+            
+            <div class="qr-section">
+                <h3 style="color: #333; margin-top: 0;">🎟️ קוד QR לכניסה</h3>
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=04eec985-bb43-46ca-b893-165e1cd27c10" 
+                     alt="QR Code" style="border: 3px solid #667eea; border-radius: 10px;">
+                <p style="color: #666; margin-bottom: 0;">הצג קוד זה בכניסה לאירוע</p>
+            </div>
+            
+            <div class="buyer-info">
+                <h3 style="color: #f57c00; margin-top: 0;">👤 פרטי רוכש הכרטיס</h3>
+                <p><strong>שם:</strong> יונתן כהן</p>
+                <p><strong>מייל:</strong> yonatancohen12123@gmail.com</p>
+                <p><strong>טלפון:</strong> 0501234567</p>
+                <p><strong>כמות כרטיסים:</strong> 1</p>
+                <p><strong>מחיר כולל:</strong> ₪89</p>
+            </div>
+            
+            <div class="ticket-id">
+                <strong>מספר כרטיס:</strong><br>
+                04eec985-bb43-46ca-b893-165e1cd27c10
+            </div>
+            
+            <div style="text-align: center; color: #666; font-size: 14px; padding: 20px; border-top: 1px solid #eee;">
+                <p><strong>הוראות חשובות:</strong></p>
+                <ul style="list-style: none; padding: 0;">
+                    <li>🔒 שמור את הכרטיס במקום בטוח</li>
+                    <li>📱 הצג את קוד ה-QR בכניסה</li>
+                    <li>📧 support@animals-group.com</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

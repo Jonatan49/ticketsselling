@@ -1,0 +1,553 @@
+{
+  "testSummary": {
+    "totalTests": 40,
+    "successCount": 36,
+    "failureCount": 4,
+    "successRate": 90,
+    "timestamp": "2025-08-04T09:27:05.435Z"
+  },
+  "codeBreakdown": {
+    "REP_0005": {
+      "success": 7,
+      "total": 7
+    },
+    "MANAGER_0001": {
+      "success": 6,
+      "total": 6
+    },
+    "REP_0002": {
+      "success": 3,
+      "total": 3
+    },
+    "REP_0004": {
+      "success": 5,
+      "total": 5
+    },
+    "MANAGER_0002": {
+      "success": 4,
+      "total": 4
+    },
+    "MANAGER_0003": {
+      "success": 3,
+      "total": 3
+    },
+    "REP_0003": {
+      "success": 3,
+      "total": 3
+    },
+    "REP_0001": {
+      "success": 3,
+      "total": 3
+    },
+    "REP_SPECIAL!@#": {
+      "success": 0,
+      "total": 1
+    },
+    "rep_lowercase": {
+      "success": 0,
+      "total": 1
+    },
+    "": {
+      "success": 0,
+      "total": 1
+    },
+    "INVALID_CODE": {
+      "success": 0,
+      "total": 1
+    },
+    "MANAGER_9999": {
+      "success": 1,
+      "total": 1
+    },
+    "REP_9999": {
+      "success": 1,
+      "total": 1
+    }
+  },
+  "trackingMethodStats": {
+    "directTracking": 36,
+    "backupTracking": 0
+  },
+  "detailedResults": [
+    {
+      "testNumber": 2,
+      "referralCode": "REP_0005",
+      "ticketId": "b79960ae-7c6f-49e2-b2d7-0b476dd85035",
+      "user": "בודק מערכת ff0be2f7",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0005",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:57.099Z"
+    },
+    {
+      "testNumber": 1,
+      "referralCode": "MANAGER_0001",
+      "ticketId": "5f3c4d9e-8c52-4a6a-aeca-eff414bc6479",
+      "user": "בודק מערכת b256d0a7",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0001",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:57.101Z"
+    },
+    {
+      "testNumber": 3,
+      "referralCode": "REP_0005",
+      "ticketId": "5d95da18-06b6-4d33-9b35-c14a05c485fa",
+      "user": "בודק מערכת aa1e119f",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0005",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:57.101Z"
+    },
+    {
+      "testNumber": 4,
+      "referralCode": "REP_0002",
+      "ticketId": "3a2f7e11-371a-4ba1-b6bc-590ddd97f834",
+      "user": "בודק מערכת b778d4ff",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0002",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:57.280Z"
+    },
+    {
+      "testNumber": 8,
+      "referralCode": "REP_0002",
+      "ticketId": "f5fdc5e3-bc15-41e3-8d50-50f9f5597202",
+      "user": "בודק מערכת 37584910",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0002",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:57.284Z"
+    },
+    {
+      "testNumber": 10,
+      "referralCode": "REP_0005",
+      "ticketId": "f4a8130e-22bb-4bbf-9e73-92aee858c6fe",
+      "user": "בודק מערכת fb7b63f3",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0005",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:57.296Z"
+    },
+    {
+      "testNumber": 7,
+      "referralCode": "MANAGER_0001",
+      "ticketId": "7f5e33f3-a5bb-467e-8046-2cc1bca8f04b",
+      "user": "בודק מערכת 44d41b77",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0001",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:57.297Z"
+    },
+    {
+      "testNumber": 9,
+      "referralCode": "REP_0004",
+      "ticketId": "9f60f95f-f330-47e3-b2c2-b2b2feec1117",
+      "user": "בודק מערכת a51d4954",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0004",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:57.299Z"
+    },
+    {
+      "testNumber": 6,
+      "referralCode": "MANAGER_0002",
+      "ticketId": "693d83b6-2fba-402f-b75d-521242afb7f0",
+      "user": "בודק מערכת d3d9495c",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0002",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:57.304Z"
+    },
+    {
+      "testNumber": 5,
+      "referralCode": "MANAGER_0003",
+      "ticketId": "3e7f6432-08db-4fa9-b3b7-81b66d229641",
+      "user": "בודק מערכת 35c0ee0c",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0003",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:57.310Z"
+    },
+    {
+      "testNumber": 11,
+      "referralCode": "MANAGER_0002",
+      "ticketId": "18d1a028-6043-480f-974f-ab58638bf80a",
+      "user": "בודק מערכת 276a32ad",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0002",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:59.997Z"
+    },
+    {
+      "testNumber": 12,
+      "referralCode": "REP_0003",
+      "ticketId": "006c5877-ab22-4862-b9ef-42e47a21f0ef",
+      "user": "בודק מערכת ec49c9d1",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0003",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:59.998Z"
+    },
+    {
+      "testNumber": 19,
+      "referralCode": "REP_0004",
+      "ticketId": "0bba3d5e-cfbb-4530-bfd9-ea630aaa8e32",
+      "user": "בודק מערכת d9e6695c",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0004",
+      "error": null,
+      "timestamp": "2025-08-04T09:26:59.999Z"
+    },
+    {
+      "testNumber": 17,
+      "referralCode": "MANAGER_0001",
+      "ticketId": "72c60522-5369-4689-be4a-c26a97f0fd88",
+      "user": "בודק מערכת f4dc89cb",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0001",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:00.005Z"
+    },
+    {
+      "testNumber": 20,
+      "referralCode": "REP_0004",
+      "ticketId": "e1274cad-bd25-482b-8c55-2c2a76e887bc",
+      "user": "בודק מערכת f414c80b",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0004",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:00.006Z"
+    },
+    {
+      "testNumber": 13,
+      "referralCode": "REP_0001",
+      "ticketId": "67a24e6f-04ba-44ba-aaf7-9165495eff13",
+      "user": "בודק מערכת 37281053",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0001",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:00.014Z"
+    },
+    {
+      "testNumber": 18,
+      "referralCode": "MANAGER_0003",
+      "ticketId": "74c30f66-c321-49d3-a13d-d83b1f39a5fc",
+      "user": "בודק מערכת 48a63a76",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0003",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:00.015Z"
+    },
+    {
+      "testNumber": 14,
+      "referralCode": "MANAGER_0003",
+      "ticketId": "22e5e5f0-fefc-4209-a288-f42d63d9ca5e",
+      "user": "בודק מערכת b2fb692d",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0003",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:00.024Z"
+    },
+    {
+      "testNumber": 16,
+      "referralCode": "REP_0005",
+      "ticketId": "942d9fd2-fb4b-4657-965b-9a79e5b489b6",
+      "user": "בודק מערכת 280e112e",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0005",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:00.025Z"
+    },
+    {
+      "testNumber": 15,
+      "referralCode": "MANAGER_0001",
+      "ticketId": "d13dc712-c464-4f79-bbb9-c00102380488",
+      "user": "בודק מערכת 04b9cb55",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0001",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:00.026Z"
+    },
+    {
+      "testNumber": 28,
+      "referralCode": "REP_0005",
+      "ticketId": "d1a7aa22-ea66-4c6a-be6b-e793963dff54",
+      "user": "בודק מערכת f3d8033e",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0005",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:02.707Z"
+    },
+    {
+      "testNumber": 23,
+      "referralCode": "REP_0005",
+      "ticketId": "464b1ab7-4fcc-4248-afaa-4d72df86ab6c",
+      "user": "בודק מערכת a31afe6f",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0005",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:02.708Z"
+    },
+    {
+      "testNumber": 21,
+      "referralCode": "MANAGER_0002",
+      "ticketId": "bc506b53-4374-41c4-b2d8-25ab4edff951",
+      "user": "בודק מערכת 48c00777",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0002",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:02.709Z"
+    },
+    {
+      "testNumber": 30,
+      "referralCode": "REP_0002",
+      "ticketId": "77f3b670-3143-4029-8069-a0ad686895d6",
+      "user": "בודק מערכת 5b922f80",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0002",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:02.719Z"
+    },
+    {
+      "testNumber": 25,
+      "referralCode": "MANAGER_0001",
+      "ticketId": "f7bce7ee-9d30-46b0-a3c3-3572d22f80c2",
+      "user": "בודק מערכת 59c261d9",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0001",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:02.721Z"
+    },
+    {
+      "testNumber": 29,
+      "referralCode": "REP_0005",
+      "ticketId": "7275433c-a220-47e6-a946-f8120d767a1e",
+      "user": "בודק מערכת 7943826c",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0005",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:02.722Z"
+    },
+    {
+      "testNumber": 22,
+      "referralCode": "REP_0004",
+      "ticketId": "50b76588-0d82-4a7f-adff-d4437407ea19",
+      "user": "בודק מערכת c3efbd4f",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0004",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:02.724Z"
+    },
+    {
+      "testNumber": 27,
+      "referralCode": "REP_0004",
+      "ticketId": "f1852cdd-ea9b-4b7d-986e-d7a26f8e3600",
+      "user": "בודק מערכת 760bc3fe",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0004",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:02.729Z"
+    },
+    {
+      "testNumber": 26,
+      "referralCode": "REP_0003",
+      "ticketId": "1466e559-4367-4156-9bdb-566d94676f01",
+      "user": "בודק מערכת 5d466302",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0003",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:02.732Z"
+    },
+    {
+      "testNumber": 24,
+      "referralCode": "REP_0003",
+      "ticketId": "e3f1b44e-83a3-45de-914c-2abb870da213",
+      "user": "בודק מערכת 5a443733",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0003",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:02.733Z"
+    },
+    {
+      "testNumber": 40,
+      "referralCode": "REP_SPECIAL!@#",
+      "ticketId": "994e8864-769e-47d9-bd91-e1dc0605e2b5",
+      "user": "בודק מערכת b7e7efcf",
+      "directTracking": false,
+      "backupTracking": false,
+      "overallSuccess": false,
+      "storedCode": null,
+      "error": null,
+      "timestamp": "2025-08-04T09:27:05.365Z"
+    },
+    {
+      "testNumber": 39,
+      "referralCode": "rep_lowercase",
+      "ticketId": "1c6a1e9d-5b75-48ed-9814-f45f1bdde1e2",
+      "user": "בודק מערכת 8d536026",
+      "directTracking": false,
+      "backupTracking": false,
+      "overallSuccess": false,
+      "storedCode": null,
+      "error": null,
+      "timestamp": "2025-08-04T09:27:05.366Z"
+    },
+    {
+      "testNumber": 38,
+      "referralCode": "",
+      "ticketId": "d34c5a83-d159-4d1a-ab1f-70cfe1726e1e",
+      "user": "בודק מערכת 91445b33",
+      "directTracking": false,
+      "backupTracking": false,
+      "overallSuccess": false,
+      "storedCode": null,
+      "error": null,
+      "timestamp": "2025-08-04T09:27:05.367Z"
+    },
+    {
+      "testNumber": 37,
+      "referralCode": "INVALID_CODE",
+      "ticketId": "957b226f-5e3b-4b14-88a2-2eb467bb64bd",
+      "user": "בודק מערכת b36ce68d",
+      "directTracking": false,
+      "backupTracking": false,
+      "overallSuccess": false,
+      "storedCode": null,
+      "error": null,
+      "timestamp": "2025-08-04T09:27:05.372Z"
+    },
+    {
+      "testNumber": 36,
+      "referralCode": "MANAGER_9999",
+      "ticketId": "e9d6dfdc-232a-49b4-9dd2-f4ce48f002c4",
+      "user": "בודק מערכת c20e4ebc",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_9999",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:05.413Z"
+    },
+    {
+      "testNumber": 33,
+      "referralCode": "REP_0001",
+      "ticketId": "491615e6-073b-437a-874e-524859f48b70",
+      "user": "בודק מערכת 0679894e",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0001",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:05.414Z"
+    },
+    {
+      "testNumber": 31,
+      "referralCode": "MANAGER_0002",
+      "ticketId": "754075e4-0557-41d2-a5bf-f3f165989e32",
+      "user": "בודק מערכת 45393e2a",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0002",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:05.426Z"
+    },
+    {
+      "testNumber": 32,
+      "referralCode": "REP_0001",
+      "ticketId": "b10abd2f-70dc-4b1d-9aee-44818e035945",
+      "user": "בודק מערכת e23dbd95",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_0001",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:05.427Z"
+    },
+    {
+      "testNumber": 34,
+      "referralCode": "MANAGER_0001",
+      "ticketId": "50acd9d1-943b-4f9f-b1fa-63dac80b8807",
+      "user": "בודק מערכת d727240a",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "MANAGER_0001",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:05.431Z"
+    },
+    {
+      "testNumber": 35,
+      "referralCode": "REP_9999",
+      "ticketId": "3ec67bee-9ee2-43db-98c0-6c2249b88ff6",
+      "user": "בודק מערכת 0a9424b8",
+      "directTracking": true,
+      "backupTracking": false,
+      "overallSuccess": true,
+      "storedCode": "REP_9999",
+      "error": null,
+      "timestamp": "2025-08-04T09:27:05.432Z"
+    }
+  ]
+}
